@@ -1,26 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <!-- Google Analytics: replace the single ID below with your GA4 measurement ID.
-       No tracking script loads until a valid G- ID is supplied.
-       Setup reference: https://support.google.com/analytics/answer/17231523 -->
-  <script id="google-analytics-setup">
-    (function () {
-      const GOOGLE_ANALYTICS_ID = 'PASTE_YOUR_GA4_ID_HERE';
-      if (!/^G-[A-Z0-9]+$/.test(GOOGLE_ANALYTICS_ID)) return;
-
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-      window.gtag('js', new Date());
-      window.gtag('config', GOOGLE_ANALYTICS_ID);
-
-      const googleTag = document.createElement('script');
-      googleTag.async = true;
-      googleTag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GOOGLE_ANALYTICS_ID);
-      document.head.appendChild(googleTag);
-    })();
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBZH5B9G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
   </script>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f6f3">
   <meta name="description" content="Kyle Craig builds AI workflow automation, AI-powered CRM and sales intelligence, knowledge assistants, and B2B demand generation and conversion copy. Freelance strategy and hands-on implementation.">
@@ -1275,6 +1262,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .offer-list { margin:1.25rem 0 0; padding:0; list-style:none; }
     .offer-list li { display:grid; grid-template-columns:1.2rem 1fr; gap:.55rem; padding:.65rem 0; border-top:1px solid var(--line); font-size:.95rem; line-height:1.5; }
     .offer-list li::before { content:"✓"; font-weight:700; color:var(--moss); }
+    .offer-list__link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
     .offer-card--recommended .offer-list li { border-color:#3d5a4c; }
     .offer-card--recommended .offer-list li::before { color:var(--lime); }
     .offer-card__terms { margin-top:1rem; font-size:.85rem; line-height:1.5; color:var(--muted); }
@@ -2479,6 +2467,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <li>Review of your current tools, campaigns, and handoffs</li>
             <li>A forecast of the improvement worth going after</li>
             <li>A recommended plan: which growth lever to focus on and what to build</li>
+            <li><span>Start here. We’ll schedule a 30-minute free phone call to discuss your project. If there is a fit, the next step is a one-time, fixed fee review of your growth opportunities. <a class="offer-list__link" data-booking href="https://forms.gle/eAk5QwaA99YExbNZA" target="_blank" rel="noopener">Click link to start.</a></span></li>
           </ul>
           <p class="offer-card__terms">Fixed fee, 100% credited toward the project. Covered by the <a href="#faq">DOUBLE Guarantee</a>.</p>
           <div class="offer-card__action">
@@ -2494,6 +2483,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <li>Review of the AI workflows you already run</li>
             <li>Unnecessary steps and spend, identified</li>
             <li>A rebuild plan with more efficient orchestration</li>
+            <li><span>First time? Start with the Growth Opportunity Review. We’ll talk about this topic.</span></li>
           </ul>
           <p class="offer-card__terms">Best fit for <span class="stage-chip stage-chip--build">Growth lever 2 · Build</span>.</p>
           <div class="offer-card__action">
@@ -2509,6 +2499,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <li>One system or campaign, built in the tools you already use</li>
             <li>Tested against real records and buyer scenarios</li>
             <li>Documented handoff so your team can run it</li>
+            <li><span>First time? Start with the Growth Opportunity Review. We’ll talk about this topic.</span></li>
           </ul>
           <p class="offer-card__terms">Scoped and quoted after the project analysis.</p>
           <div class="offer-card__action">
@@ -2523,7 +2514,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <div>
         <p class="eyebrow">Start here</p>
         <h2 class="cta-band__title" id="cta-band-heading">One simple click and we'll begin.<br><span class="serif">Start with a review of potential growth areas.</span></h2>
-        <p class="cta-band__copy">I’ll charge a fixed fee, which is 100% credited toward the project.</p>
+        <p class="cta-band__copy">We’ll start with a 30-minute call to review your business. If there is a fit, the next step is a fixed, one-time investment for the Growth Opportunity Review.</p>
+        <p class="cta-band__copy">You pay only if it is a fit. If we do a future project, the investment is credited toward your project.</p>
       </div>
       <a class="button button-primary button-xl" data-booking href="https://forms.gle/eAk5QwaA99YExbNZA" target="_blank" rel="noopener">Find My Next Growth Win <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
     </aside>
@@ -2830,7 +2822,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </div>
         <div>
           <div class="booking-panel">
-            <p class="booking-panel__intro">Tell me what you’re trying to improve, what you want to build, what’s getting in the way, and what you need to reach your goal.</p>
+            <p class="booking-panel__intro">Tell me what you’re trying to improve, what you want to build, what’s getting in the way, and what you need to reach your goal. We’ll start with a free 30-minute call to review your business. If there is a fit, the next step is a fixed, one-time investment for the Growth Opportunity Review.</p>
+            <p class="booking-panel__offer">The investment for the Growth Opportunity Review is $4,500 and you pay only if it is a fit. And you are protected by the DOUBLE GUARANTEE.</p>
             <p class="booking-panel__offer">DOUBLE Guarantee. Since the first step is a one-time analysis, I’m asking you to take a chance on me more or less sight unseen, so I’m making you this DOUBLE guarantee.</p>
             <p class="booking-panel__offer">I'm confident enough in my forecasts to bet my fee on them. If the conservative case doesn't show at least double your investment, I’ll refund every penny you've paid, even if we've already had the call. If you decide to work with me, then I'll make this initial investment 100% credited toward the project. You're protected in two ways. Even if you decide to implement on your own. You have two guarantees that your investment will pay off!</p>
             <a class="button button-light button-xl" data-booking href="https://forms.gle/eAk5QwaA99YExbNZA" target="_blank" rel="noopener">Find My Next Growth Win <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
